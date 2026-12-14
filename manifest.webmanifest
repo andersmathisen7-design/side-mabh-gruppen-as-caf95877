@@ -1,0 +1,25 @@
+{
+  "name": "Mabh Gruppen AS",
+  "short_name": "Mabh Gruppen",
+  "description": "Mabh Gruppen AS tar seg av uteområder og eiendomsdrift i Slependen, Oslo og Akershus. Vi kommer på befaring og gir deg et tilbud.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2f6b3a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
