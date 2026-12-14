@@ -8,7 +8,7 @@
 ## Tjenester
 
 - Anleggsgartner: Skjøtsel av eksisterende uteområder og opparbeidelse av nye, fra hekk til kantstein og støttemur.
-- Vaktmesterservice: Vaktmestere som tar hånd om bygningsmassen og de tekniske rommene.
+- Vaktmester: Vaktmestere som tar hånd om bygningsmassen og de tekniske rommene.
 
 ## Om nettsiden
 
